@@ -1,0 +1,48 @@
+### s
+===== s INVENTED HOUSE
+train sat hours median 111.875
+heat metered abs: UA +16% [-16..+44] C +22% [-7..+97] south -12% [-47..+33] west +1% [-18..+53]
+heat metered per-C: loss/C -11% [-30..+11] south/C -22% [-71..+34] west/C -15% [-34..+1] (S+W)/C -13% [-42..+10] S+W per loss -14% [-28..+17]
+temp only per-C: loss/C -3% [-13..+22] south/C -20% [-69..+6] west/C -7% [-27..+14] (S+W)/C -17% [-34..+12] S+W per loss -18% [-34..+16]
+temp only cap per loss -14% [-21..+24]  (at -25/25C)
+held-out days 260 bad days 76
+always typical     MAE 1.35 (seed range 1.00-1.89) | on bad days 2.08 | hits 7/76 false 19
+same as yesterday  MAE 1.18 (seed range 0.91-1.44) | on bad days 1.25 | hits 46/76 false 31
+regression 4 coef  MAE 1.16 (seed range 0.84-1.37) | on bad days 1.36 | hits 29/76 false 14
+RC temp only       MAE 0.71 (seed range 0.48-1.01) | on bad days 1.00 | hits 48/76 false 9
+### s step
+===== s INVENTED HOUSE
+train sat hours median 106.5
+heat metered abs: UA +0% [-17..+43] C +4% [-23..+37] south -12% [-57..+23] west -6% [-22..+31]
+heat metered per-C: loss/C +2% [-31..+22] south/C -12% [-65..+12] west/C -8% [-22..+6] (S+W)/C -9% [-27..+3] S+W per loss -12% [-36..+12]
+temp only per-C: loss/C +9% [-22..+30] south/C -21% [-56..-0] west/C -9% [-23..+24] (S+W)/C -13% [-30..+30] S+W per loss -19% [-36..+11]
+temp only cap per loss -4% [-16..+49]  (at -25/25C)
+held-out days 260 bad days 76
+always typical     MAE 1.36 (seed range 1.05-1.59) | on bad days 1.66 | hits 16/76 false 36
+same as yesterday  MAE 1.18 (seed range 0.91-1.44) | on bad days 1.25 | hits 46/76 false 31
+regression 4 coef  MAE 1.29 (seed range 0.93-1.71) | on bad days 1.22 | hits 45/76 false 41
+RC temp only       MAE 0.71 (seed range 0.43-0.98) | on bad days 1.06 | hits 49/76 false 9
+### w
+===== w INVENTED HOUSE
+train sat hours median 14.0
+heat metered abs: UA +27% [+1..+67] C +433% [+267..+6477] south +127% [+41..+268] west -60% [-78..+43]
+heat metered per-C: loss/C -81% [-98..-69] south/C -64% [-97..-44] west/C -95% [-99..-70] (S+W)/C -83% [-99..-62] S+W per loss -14% [-44..+45]
+temp only per-C: loss/C -93% [-98..-49] south/C -95% [-99..-49] west/C -94% [-99..-78] (S+W)/C -94% [-99..-66] S+W per loss -24% [-60..+2]
+temp only cap per loss -1% [-22..+18]  (at -25/25C)
+held-out days 260 bad days 73
+always typical     MAE 1.12 (seed range 0.81-1.41) | on bad days 2.94 | hits 0/73 false 0
+same as yesterday  MAE 0.69 (seed range 0.56-0.82) | on bad days 1.03 | hits 51/73 false 22
+regression 4 coef  MAE 0.75 (seed range 0.58-0.98) | on bad days 2.06 | hits 15/73 false 1
+RC temp only       MAE 0.37 (seed range 0.30-0.45) | on bad days 0.69 | hits 57/73 false 13
+### w step
+===== w INVENTED HOUSE
+train sat hours median 17.5
+heat metered abs: UA +13% [-13..+40] C +73% [+23..+1318] south +14% [-35..+80] west -31% [-64..+32]
+heat metered per-C: loss/C -37% [-91..-17] south/C -46% [-92..+6] west/C -65% [-92..-18] (S+W)/C -52% [-92..-27] S+W per loss -20% [-38..+9]
+temp only per-C: loss/C -3% [-62..+68] south/C -54% [-86..-21] west/C -54% [-89..-9] (S+W)/C -52% [-79..-14] S+W per loss -49% [-63..-25]
+temp only cap per loss +30% [+12..+37]  (at -25/25C)
+held-out days 260 bad days 73
+always typical     MAE 1.03 (seed range 0.82-1.30) | on bad days 2.62 | hits 0/73 false 0
+same as yesterday  MAE 0.69 (seed range 0.56-0.82) | on bad days 1.03 | hits 51/73 false 22
+regression 4 coef  MAE 1.12 (seed range 0.87-1.45) | on bad days 2.10 | hits 15/73 false 9
+RC temp only       MAE 0.45 (seed range 0.22-0.70) | on bad days 0.73 | hits 70/73 false 21

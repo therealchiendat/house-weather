@@ -1,0 +1,12 @@
+base days peak>26: 160, >27: 65 of 560; mean peak 25.1; days in>26 and hotter than outside at 15-18h: 66
+example 1 20 [(6, 22.8, 12.7, 0.1), (8, 22.9, 15.2, 0.5), (10, 23.1, 19.4, 1.0), (12, 23.2, 21.4, 1.5), (14, 23.8, 23.5, 1.8), (16, 25.3, 23.6, 1.8), (18, 26.3, 21.9, 1.8), (20, 25.2, 18.4, 1.8), (22, 23.7, 15.5, 1.8)]
+indoor shades -18% days peak>26: 76, >27: 19 of 560; mean peak 24.5; days in>26 and hotter than outside at 15-18h: 5
+exterior shades west -55% days peak>26: 5, >27: 0 of 560; mean peak 23.7; days in>26 and hotter than outside at 15-18h: 0
+heat pump +50% days peak>26: 51, >27: 8 of 560; mean peak 24.4; days in>26 and hotter than outside at 15-18h: 3
+heat pump +50% days min<19: 0 of 560; coldest 19.8; mean min on snap days 20.2
+base days min<19: 53 of 560; coldest 15.9; mean min on snap days 18.3
+air leakage halved days min<19: 15 of 560; coldest 18.3; mean min on snap days 19.6
+summer >26: yesterday              hits 48/82 missed 34 false 32
+summer >26: rule fixed at a guess  hits 23/82 missed 59 false 10
+summer >26: rule tuned on 2 weeks  hits 49/82 missed 33 false 29
+summer >26: RC                     hits 53/82 missed 29 false 9

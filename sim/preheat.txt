@@ -1,0 +1,3 @@
+steady 21 mean nightly low, snap days 1-3: [19.9 18.2 17. ] nights<19: 41 of 60; day before mean 20.9
++2 from the afternoon before, through the snap mean nightly low, snap days 1-3: [21.1 19.4 18. ] nights<19: 25 of 60; day before mean 21.7
++2 from a full day earlier mean nightly low, snap days 1-3: [21.4 19.5 18.1] nights<19: 22 of 60; day before mean 22.6

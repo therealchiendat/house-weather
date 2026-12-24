@@ -1,0 +1,2 @@
+coldest hour in training median -17.881625985020527 held-out -23.760634574703698
+summer peak MAE/bias: summer-fit (np.float64(0.7096705306764135), np.float64(-0.31393848083130677)) winter-fit + true cooling capacity (np.float64(1.6243512398468454), np.float64(-1.6134925227405728))
